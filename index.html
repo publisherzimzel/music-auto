@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Word to Song Generator 🎵 — Type Words, Hear Music</title>
+  <meta name="description" content="Turn any word or phrase into a unique song instantly. No downloads, no accounts. Works in your browser using Web Audio.">
+  <meta name="keywords" content="word to song, text to music, generate music, melody generator, web audio, tone.js">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Word to Song Generator 🎵">
+  <meta property="og:description" content="Type any word or phrase and hear it become music.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://example.com/">
+  <meta property="og:image" content="https://example.com/og-image.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Word to Song Generator 🎵">
+  <meta name="twitter:description" content="Type any word or phrase and hear it become music.">
+  <meta name="twitter:image" content="https://example.com/og-image.png">
+
+  <link rel="canonical" href="https://example.com/">
+
+  <!-- Preconnects for faster CDN loads -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://unpkg.com" crossorigin>
+
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <!-- Top Banner Ad Placeholder -->
+  <div class="ad-banner ad-top" aria-label="Top banner ad" role="region">
+    <div class="ad-placeholder">Top Banner Ad Space</div>
+  </div>
+
+  <header class="site-header">
+    <h1>Word to Song Generator 🎵</h1>
+    <p class="subtitle">Type words. Generate music. Right in your browser.</p>
+  </header>
+
+  <main class="container">
+    <aside class="sidebar" aria-label="Sponsored ads">
+      <div class="ad-card">Sponsored Ad Space</div>
+      <div class="ad-card">Sponsored Ad Space</div>
+    </aside>
+
+    <section class="content" aria-live="polite">
+      <form id="generator-form" class="generator" autocomplete="off">
+        <label for="phrase" class="visually-hidden">Enter a word or phrase</label>
+        <input id="phrase" name="phrase" type="text" inputmode="text" maxlength="120" placeholder="Type a word or phrase..." required>
+        <button type="submit" id="generate-btn">Generate Song</button>
+      </form>
+
+      <div class="controls">
+        <button type="button" id="play-btn" disabled>Play</button>
+        <button type="button" id="stop-btn" disabled>Stop</button>
+      </div>
+
+      <div id="status" class="status" role="status" aria-live="polite">Enter text and tap Generate.</div>
+
+      <div class="ad-inline">
+        <div class="ad-placeholder">Inline Ad Space</div>
+      </div>
+
+      <section class="info">
+        <h2>How it works</h2>
+        <p>We map letters from your text to musical notes and rhythms, then synthesize audio in your browser using Web Audio. No data leaves your device.</p>
+      </section>
+
+      <section class="links">
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./faqs.html">FAQs</a>
+      </section>
+    </section>
+  </main>
+
+  <!-- Bottom Banner Ad Placeholder -->
+  <div class="ad-banner ad-bottom" aria-label="Bottom banner ad" role="region">
+    <div class="ad-placeholder">Bottom Banner Ad Space</div>
+  </div>
+
+  <!-- Tone.js CDN (lightweight) -->
+  <script defer src="https://cdn.jsdelivr.net/npm/tone@14.8.49/build/Tone.min.js"></script>
+  <script defer src="./script.js"></script>
+</body>
+  
+</html>
+
+

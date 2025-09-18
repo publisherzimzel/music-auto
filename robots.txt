@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# Point to sitemap
+Sitemap: https://example.com/sitemap.xml
+
